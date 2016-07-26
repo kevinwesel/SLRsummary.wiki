@@ -3,3 +3,15 @@ Welcome to the SLRsummary wiki!
 The purpose of this wiki is to explain how to use a script that turns the lost repeats results of ROP into human-readable and CSV output files that summarize the data into numeric tables.
 
 **Part 1: Parameters the Script Takes**
+The script takes two parameters.  Firstly, it takes in a tsv file (or other text file) of ROP output data.  The absolute path of the data should be provided after the python script is called.  The file of output results should look like this:
+
+    HWI-D00108:213:C3U67ACXX:1:1101:3247:8212/1	L1MB4-L1-Homo	87.30	63	7	1	37	98	686	624 1e-14	73.1
+    HWI-D00108:213:C3U67ACXX:1:1101:10036:9092/1	AluYk11-SINE1/7SL-Primates	93.00	100	7	0	1	100	157	256	6e-37	 147
+    HWI-D00108:213:C3U67ACXX:1:1101:2558:9457/1	L1HS-L1-Homo	100.00	100	0	0	1	100	5074	5173	1e-48	 185
+    HWI-D00108:213:C3U67ACXX:1:1101:2558:9457/2	L1HS-L1-Homo	97.96	98	1	1	1	98	5270	5174	1e-43	 169
+    HWI-D00108:213:C3U67ACXX:1:1101:19140:9848/2	AluSz	92.41	79	6	0	1	79	64	142	6e-27	 113
+    HWI-D00108:213:C3U67ACXX:1:1101:18630:10959/2	AluSg7-SINE1/7SL-Primates	91.58	95	6	2	1	95	133	41	6e-32	 130
+    HWI-D00108:213:C3U67ACXX:1:1101:20536:14815/1	L1PA5-L1-Homo	98.96	96	1	0	1	96	182	87	1e-44	 172
+    HWI-D00108:213:C3U67ACXX:1:1101:12048:16383/1	SVA_F-SINE-Homo	95.45	44	2	0	13	56	373	330	3e-14	71.3
+    HWI-D00108:213:C3U67ACXX:1:1101:2876:16715/1	AluYb8a1-SINE1/7SL-Homo	97.96	49	1	0	1	49	49	1	1e-18	86.1
+    HWI-D00108:213:C3U67ACXX:1:1101:2131:19253/1	CER-SAT-Homo	90.72	97	9	0	4	100	170	266	6e-32	 130
