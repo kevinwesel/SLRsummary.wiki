@@ -4,7 +4,9 @@ The purpose of this wiki is to explain how to use a script that turns the lost r
 
 **Part 1: Parameters the Script Takes**
 
-The script takes two parameters.  Firstly, it takes in a tsv file (or other text file) of ROP output data.  The absolute path of the data should be provided after the python script is called.  The file of output results should look like this:
+The script takes two parameters.  
+
+**First,** it takes in a tsv file (or other text file) of ROP output data.  The absolute path of the data should be provided after the python script is called.  The file of output results should look like this:
 
     HWI-D00108:213:C3U67ACXX:1:1101:3247:8212/1	L1MB4-L1-Homo	87.30	63	7	1	37	98	686	624 1e-14	73.1
     HWI-D00108:213:C3U67ACXX:1:1101:10036:9092/1	AluYk11-SINE1/7SL-Primates	93.00	100	7	0	1	100	157	256	6e-37	 147
@@ -17,4 +19,17 @@ The script takes two parameters.  Firstly, it takes in a tsv file (or other text
     HWI-D00108:213:C3U67ACXX:1:1101:2876:16715/1	AluYb8a1-SINE1/7SL-Homo	97.96	49	1	0	1	49	49	1	1e-18	86.1
     HWI-D00108:213:C3U67ACXX:1:1101:2131:19253/1	CER-SAT-Homo	90.72	97	9	0	4	100	170	266	6e-32	 130
 
-Important things to note about the ROP output parameter: 1. The name of the read itself (HWI-D00108-etc.) should be in the first column, and the element name (L1MB4-L1-Homo) should be in the second column.
+
+and a possible absolute path might look like this:
+    /u/home/k/kwesel/scratch/repeatLostGTEX/data/G41588.GTEX-WY7C-2026.1.unmapped_trim_after_rRNA.fasta_after_rRNA_lostHuman.fasta_lostRepeats_blastFormat6.tsv
+
+
+Important things to note about the ROP output parameter:  The name of the read itself (HWI-D00108-etc.) should be in the first column, and the element name (L1MB4-L1-Homo) should be in the second column.
+
+
+**Second,** the script takes the directory of where the output should be saved.  This parameter should be a folder as opposed to a file.  The absolute path of a directory to save results in might look like this:
+
+    /u/home/k/kwesel/scratch/repeatLostGTEX/results
+
+
+Important things to note about the output location parameter:  There should NOT be an additional slash at the end of the absolute path: (not results/).  
