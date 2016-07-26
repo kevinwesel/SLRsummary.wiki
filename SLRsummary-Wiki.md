@@ -132,7 +132,9 @@ Example:
 
 The first row 's first column says "File_Name" to label the file that will come below it in the second row, and then has every element filling out the rest of the row, each one separated by commas.  
 
-The second row's first column has the full title of the sample without the original ".tsv" extension.  
+The second row's first column has the full title of the sample without the original ".tsv" extension.  The rest of the second row has every number of reads that matched up with each element in the sample.
+
+This output file, although less human-readable, can be used for graphing, but it can also be used to show the data of many samples at once - the second row from the outputfile for other samples can all be concatenated together to produce one large file of data.
 
 
 
