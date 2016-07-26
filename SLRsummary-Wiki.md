@@ -134,7 +134,26 @@ The first row 's first column says "File_Name" to label the file that will come 
 
 The second row's first column has the full title of the sample without the original ".tsv" extension.  The rest of the second row has every number of reads that matched up with each element in the sample.
 
+
+Important Note:
+
 This output file, although less human-readable, can be used for graphing, but it can also be used to show the data of many samples at once - the second row from the outputfile for other samples can all be concatenated together to produce one large file of data.
 
+
+The bash script to concatenate many of these output files together is provided below for your convenience:
+
+```
+for z in [location of many horizontal output files]; do grep -v File_Name $z; done > latter.csv
+
+
+grep File_Name [location of one horizontal output file] > former.csv
+
+cat former.csv latter.csv > /u/home/k/kwesel/scratch/cancerSkin/completeervfile.csv
+
+
+rm former.csv
+rm latter.csv
+
+```
 
 
