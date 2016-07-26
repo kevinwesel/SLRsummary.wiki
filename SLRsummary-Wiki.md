@@ -16,3 +16,5 @@ The script takes two parameters.  Firstly, it takes in a tsv file (or other text
     HWI-D00108:213:C3U67ACXX:1:1101:12048:16383/1	SVA_F-SINE-Homo	95.45	44	2	0	13	56	373	330	3e-14	71.3
     HWI-D00108:213:C3U67ACXX:1:1101:2876:16715/1	AluYb8a1-SINE1/7SL-Homo	97.96	49	1	0	1	49	49	1	1e-18	86.1
     HWI-D00108:213:C3U67ACXX:1:1101:2131:19253/1	CER-SAT-Homo	90.72	97	9	0	4	100	170	266	6e-32	 130
+
+Important things to note about the ROP output parameter: 1. The name of the read itself (HWI-D00108-etc.) should be in the first column, and the element name (L1MB4-L1-Homo) should be in the second column.
