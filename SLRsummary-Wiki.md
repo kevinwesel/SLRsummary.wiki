@@ -87,24 +87,24 @@ An example of the vertical TSV output file:
 
 ```
 Element Name                        Frequency 	Rel. Abundance (%) 
-EuthAT-1-hAT-Eutheria                  0	  0.0
-LTR22B2-ERV2-Homo                     12	  0.00712
-L1MDA_5-L1-Eutheria                   34	  0.02017
-CHARLIE5-hAT-Homo                      9	  0.00534
-MER66B-ERV1-Homo                       3	  0.00178
-EuthAT-N1-hAT-Eutheria                 0	  0.0
-MER90a_LTR-ERV1-Eutheria               0	  0.0
-LTR40C-ERV3-Homo                       3	  0.00178
-X9c_DNA-DNA                            0	  0.0
-HERVK11DI-ERV2-Homo                   21	  0.01246
-UCON49-L2-Mammalia                     0	  0.0
-UCON44-Repetitive                      0	  0.0
-LTR87-ERV3-Eutheria                    1	  0.00059
-MER34A1-ERV1-Eutheria                  3	  0.00178
-MADE1-Mariner/Tc1-Homo                19	  0.01127
-UCON78-DNA                             0	  0.0
-MER66_I-ERV1-Homo                     13	  0.00771
-MARE9-MARE9-Mammalia                   0	  0.0
-MER76-int-ERV3-Eutheria                3	  0.00178
+EuthAT-1-hAT-Eutheria                  0	    0.0
+LTR22B2-ERV2-Homo                     12	    0.00712
+L1MDA_5-L1-Eutheria                   34	    0.02017
+CHARLIE5-hAT-Homo                      9	    0.00534
+MER66B-ERV1-Homo                       3	    0.00178
+EuthAT-N1-hAT-Eutheria                 0	    0.0
+MER90a_LTR-ERV1-Eutheria               0	    0.0
+LTR40C-ERV3-Homo                       3	    0.00178
+X9c_DNA-DNA                            0	    0.0
+HERVK11DI-ERV2-Homo                   21	    0.01246
+UCON49-L2-Mammalia                     0	    0.0
+UCON44-Repetitive                      0	    0.0
+LTR87-ERV3-Eutheria                    1	    0.00059
+MER34A1-ERV1-Eutheria                  3	    0.00178
+MADE1-Mariner/Tc1-Homo                19	    0.01127
+UCON78-DNA                             0	    0.0
+MER66_I-ERV1-Homo                     13	    0.00771
+MARE9-MARE9-Mammalia                   0	    0.0
+MER76-int-ERV3-Eutheria                3	    0.00178
 
 ```
