@@ -28,7 +28,7 @@ and a possible absolute path might look like this:
 Important things to note about the ROP output parameter:  The name of the read itself (HWI-D00108-etc.) should be in the first column, and the element name (L1MB4-L1-Homo) should be in the second column.
 
 
-**Second,** the script takes the directory of where the output should be saved.  This parameter should be a folder as opposed to a file.  The absolute path of a directory to save results in might look like this:
+**Second,** the script takes the directory of where the two output files should be saved.  This parameter should be a folder as opposed to a file.  The absolute path of a directory to save results in might look like this:
 
     /u/home/k/kwesel/scratch/repeatLostGTEX/results
 
