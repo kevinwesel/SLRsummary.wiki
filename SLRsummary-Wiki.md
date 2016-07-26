@@ -118,9 +118,13 @@ An example of this output file's name:
     G41589.GTEX-WY7C-2226.1.unmapped_trim_after_rRNA.fasta_after_rRNA_lostHuman.fasta_lostRepeats_blastFormat6_relfreq.tsv
 
 
+
+
 Second Output File:
 
 The second output file is a two-row CSV file that is less human-readable, but can be used to turn the data into boxplot in a statistical program such as R.  
+
+The first row 's first column says "File_Name" to label the file that will come below it in the second row, and then has every element, each one separated by commas.  
 
 
 
