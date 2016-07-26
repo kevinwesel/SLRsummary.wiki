@@ -21,6 +21,7 @@ The script takes two parameters.
 
 
 and a possible absolute path might look like this:
+
     /u/home/k/kwesel/scratch/repeatLostGTEX/data/G41588.GTEX-WY7C-2026.1.unmapped_trim_after_rRNA.fasta_after_rRNA_lostHuman.fasta_lostRepeats_blastFormat6.tsv
 
 
