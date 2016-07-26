@@ -108,3 +108,13 @@ MARE9-MARE9-Mammalia                   0	    0.0
 MER76-int-ERV3-Eutheria                3	    0.00178
 
 ```
+
+
+This .tsv output file will be saved with the name "OriginalName_relfreq.tsv" (refreq standing for "relative frequency"). 
+ 
+An example of this output file:
+
+    G41589.GTEX-WY7C-2226.1.unmapped_trim_after_rRNA.fasta_after_rRNA_lostHuman.fasta_lostRepeats_blastFormat6_relfreq.tsv
+
+
+
