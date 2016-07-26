@@ -2,7 +2,38 @@ Welcome to the SLRsummary wiki!
 
 The purpose of this wiki is to explain how to use a script that turns the lost repeats results of ROP into two files, one human-readable TSV file and one graphing-ready CSV output file that both summarize the data into numeric tables.
 
-**Part 1: Parameters the Script Takes**
+**Part 1: Important Things to Know Before Using the Script**
+
+The SLR script requires a file, "allelements.txt", in the same directory location as the script itself.  This file should include all elements that the reads are matched up to.
+
+For example:
+
+
+    HERVH-ERV1-Eutheria
+    X21_LINE-CR1-Mammalia
+    UCON50-hAT-Mammalia
+    Charlie22a-hAT-Mammalia
+    PrimLTR79-ERV1-Homo sapiens
+    LTR89-ERV3-Mammalia
+    TIGGER5-Mariner/Tc1-Homo sapiens
+    LTR25-int-ERV1-Primates
+    HERV18-Endogenous Retrovirus-Homo sapiens
+    UCON55-SINE2/tRNA-Mammalia
+    MER21I-ERV1-Homo sapiens
+    LTR1F2-ERV1-Primates
+    Tigger3c-Mariner/Tc1-Primates
+    LTR13-ERV2-Homo sapiens
+    X9a_DNA-DNA transposon-Mammalia
+    EUTREP16-EUTREP16-Eutheria
+    UCON96-Repetitive element-Mammalia
+    LTR14B-ERV2-Homo sapiens
+    ALR2-SAT-Homo sapiens
+
+ Both output files will return the number of reads that matched to each element, even in that number is 0.  See more details below for more information about the organization of the output files.
+
+
+
+**Part 2: Parameters the Script Takes**
 
 The script takes two parameters.  
 
@@ -40,3 +71,14 @@ Important things to note about the output location parameter:  There should NOT 
 
 
     python ~/newcode/examplescript.py /u/home/k/kwesel/scratch/repeatLostGTEX/data/G60628.GTEX-13OVH-1826.2.unmapped_after_rRNA_lostHuman.fasta_lostRepeats_blastFormat6.tsv /u/home/k/kwesel/scratch/repeatLostGTEX/results
+
+
+
+
+**Part 3: The Output Files from the Script**
+
+
+Two output files will be created from the script.
+
+
+The first output file will be a .tsv file of three columns, one
