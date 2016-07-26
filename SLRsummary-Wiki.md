@@ -80,6 +80,7 @@ Important things to note about the output location parameter:  There should NOT 
 
 Two output files will be created from the script.
 
+First output file:
 
 The first output file will be a vertical .tsv file of three columns, with the leftmost column storing every element, the middle column storing the number of reads for that element, and the rightmost column storing the frequency out of reads that matched to that element out of all reads.
 
@@ -112,9 +113,14 @@ MER76-int-ERV3-Eutheria                3	    0.00178
 
 This .tsv output file will be saved with the name "OriginalName_relfreq.tsv" (refreq standing for "relative frequency"). 
  
-An example of this output file:
+An example of this output file's name:
 
     G41589.GTEX-WY7C-2226.1.unmapped_trim_after_rRNA.fasta_after_rRNA_lostHuman.fasta_lostRepeats_blastFormat6_relfreq.tsv
+
+
+Second Output File:
+
+The second output file is a two-row CSV file that is less human-readable, but can be used to turn the data into boxplot in a statistical program such as R.  
 
 
 
