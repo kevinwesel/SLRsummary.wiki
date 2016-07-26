@@ -3,6 +3,7 @@ Welcome to the SLRsummary wiki!
 The purpose of this wiki is to explain how to use a script that turns the lost repeats results of ROP into human-readable and CSV output files that summarize the data into numeric tables.
 
 **Part 1: Parameters the Script Takes**
+
 The script takes two parameters.  Firstly, it takes in a tsv file (or other text file) of ROP output data.  The absolute path of the data should be provided after the python script is called.  The file of output results should look like this:
 
     HWI-D00108:213:C3U67ACXX:1:1101:3247:8212/1	L1MB4-L1-Homo	87.30	63	7	1	37	98	686	624 1e-14	73.1
