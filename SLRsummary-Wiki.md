@@ -157,3 +157,5 @@ rm latter.csv
 ```
 
 
+
+NOTE: We recommend normalizing the values of both output files before graphing in reads per million by dividing by the total number of reads for each sample in order to make the data more understandable.
