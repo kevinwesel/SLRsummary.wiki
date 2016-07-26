@@ -135,6 +135,10 @@ The first row 's first column says "File_Name" to label the file that will come 
 The second row's first column has the full title of the sample without the original ".tsv" extension.  The rest of the second row has every number of reads that matched up with each element in the sample.
 
 
+An example of this output file's name:  
+
+    G60618.GTEX-13OVG-0526.2.unmapped_after_rRNA_lostHuman.fasta_lostRepeats_blastFormat6_horizfreq.csv
+
 Important Note:
 
 This output file, although less human-readable, can be used for graphing, but it can also be used to show the data of many samples at once - the second row from the outputfile for other samples can all be concatenated together to produce one large file of data.
@@ -159,3 +163,5 @@ rm latter.csv
 
 
 NOTE: We recommend normalizing the values of both output files before graphing in reads per million by dividing by the total number of reads for each sample in order to make the data more understandable.
+
+
