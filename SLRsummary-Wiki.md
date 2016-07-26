@@ -36,7 +36,7 @@ Important things to note about the ROP output parameter:  The name of the read i
 Important things to note about the output location parameter:  There should NOT be an additional slash at the end of the absolute path: (not results/). 
 
 
-** Example of a correct call to the script: **
+**Example of a correct call to the script:**
 
 
     python ~/newcode/examplescript.py /u/home/k/kwesel/scratch/repeatLostGTEX/data/G60628.GTEX-13OVH-1826.2.unmapped_after_rRNA_lostHuman.fasta_lostRepeats_blastFormat6.tsv /u/home/k/kwesel/scratch/repeatLostGTEX/results
