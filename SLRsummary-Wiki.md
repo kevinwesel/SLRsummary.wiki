@@ -44,7 +44,7 @@ For example:
 
 The script takes two parameters.  
 
-**First,** it takes in a tsv file (or other text file) of ROP output data.  The absolute path of the data should be provided after the python script is called.  The file of output results should look like this:
+**First,** it takes in a tsv file of ROP output data.  The absolute path of the data should be provided after the python script is called.  The file of output results should look like this:
 
     HWI-D00108:213:C3U67ACXX:1:1101:3247:8212/1	L1MB4-L1-Homo	87.30	63	7	1	37	98	686	624 1e-14	73.1
     HWI-D00108:213:C3U67ACXX:1:1101:10036:9092/1	AluYk11-SINE1/7SL-Primates	93.00	100	7	0	1	100	157	256	6e-37	 147
