@@ -4,7 +4,7 @@ The purpose of this wiki is to explain how to use a script that turns the lost r
 
 **Part 1: Important Things to Know Before Using the Script**
 
-The SLR script requires a file, "allelements.txt", in the same directory location as the script itself.  This file should include all elements that the reads are matched up to.
+The SLR script requires a repBase file in the same directory location as the script itself.  This file should include all elements that the reads are matched up to.
 
 For example:
 
