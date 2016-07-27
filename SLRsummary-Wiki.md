@@ -165,6 +165,6 @@ rm latter.csv
 NOTE: We recommend normalizing the values of both output files in reads per million by dividing by the total number of reads for each sample.
 
 
-That's all that the script does.  Previous versions of the script would only return a specific one of the output files, and this function can still be performed with simple edits in the code itself.  To perform further edits on only _relfreq files or _horizfreq files, we recommend using the grep function to move half of them to a different folder.
+NOTE: Previous versions of the script would only return a specific one of the output files, and this function can still be performed with simple edits in the code itself.  To perform further edits on only _relfreq files or _horizfreq files, we recommend using the grep function to move half of them to a different folder.
 
 Thanks!
