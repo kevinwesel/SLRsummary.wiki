@@ -2,6 +2,13 @@ Welcome to the SLRsummary wiki!
 
 The purpose of this wiki is to explain how to use a script that turns the lost repeats results of ROP into two files, one human-readable TSV file and one graphing-ready CSV output file that both summarize the data into numeric tables.
 
+
+**Very Brief Summary:**
+
+
+The program takes two parameters, an ROP output file and the directory where new output files should be saved, and returns in those output files the frequency of reads per element.
+
+
 **Part 1: Important Things to Know Before Using the Script**
 
 The SLR script requires a repBase file in the same directory location as the script itself.  This file should include all elements that the reads are matched up to.
