@@ -6,7 +6,7 @@ The purpose of this wiki is to explain how to use a script that turns the lost r
 **Very Brief Summary:**
 
 
-The program takes two parameters, an ROP output file and the directory where new output files should be saved, and returns in those output files the frequency of reads per element.
+The program takes two parameters, an ROP output file and the directory where new output files should be saved, and returns in those output files the frequency of reads per element in a vertical TSV file and a horizontal CSV file.
 
 
 **Part 1: Important Things to Know Before Using the Script**
